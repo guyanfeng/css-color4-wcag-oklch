@@ -1,0 +1,1522 @@
+[
+  {
+    "slug": "light-pink",
+    "cssName": "lightpink",
+    "name": "Light Pink",
+    "hex": "#FFB6C1",
+    "rgb": {
+      "r": 255,
+      "g": 182,
+      "b": 193
+    },
+    "hsl": {
+      "h": 351,
+      "s": 100,
+      "l": 86
+    },
+    "oklch": "oklch(0.847 0.086 9.1)",
+    "luminance": 0.5857,
+    "family": "Pink"
+  },
+  {
+    "slug": "pink",
+    "cssName": "pink",
+    "name": "Pink",
+    "hex": "#FFC0CB",
+    "rgb": {
+      "r": 255,
+      "g": 192,
+      "b": 203
+    },
+    "hsl": {
+      "h": 350,
+      "s": 100,
+      "l": 88
+    },
+    "oklch": "oklch(0.868 0.074 7.1)",
+    "luminance": 0.6327,
+    "family": "Pink"
+  },
+  {
+    "slug": "hot-pink",
+    "cssName": "hotpink",
+    "name": "Hot Pink",
+    "hex": "#FF69B4",
+    "rgb": {
+      "r": 255,
+      "g": 105,
+      "b": 180
+    },
+    "hsl": {
+      "h": 330,
+      "s": 100,
+      "l": 71
+    },
+    "oklch": "oklch(0.728 0.197 352.0)",
+    "luminance": 0.3466,
+    "family": "Pink"
+  },
+  {
+    "slug": "deep-pink",
+    "cssName": "deeppink",
+    "name": "Deep Pink",
+    "hex": "#FF1493",
+    "rgb": {
+      "r": 255,
+      "g": 20,
+      "b": 147
+    },
+    "hsl": {
+      "h": 328,
+      "s": 100,
+      "l": 54
+    },
+    "oklch": "oklch(0.655 0.261 356.9)",
+    "luminance": 0.2387,
+    "family": "Pink"
+  },
+  {
+    "slug": "pale-violet-red",
+    "cssName": "palevioletred",
+    "name": "Pale Violet Red",
+    "hex": "#DB7093",
+    "rgb": {
+      "r": 219,
+      "g": 112,
+      "b": 147
+    },
+    "hsl": {
+      "h": 340,
+      "s": 60,
+      "l": 65
+    },
+    "oklch": "oklch(0.678 0.138 0.7)",
+    "luminance": 0.2875,
+    "family": "Pink"
+  },
+  {
+    "slug": "medium-violet-red",
+    "cssName": "mediumvioletred",
+    "name": "Medium Violet Red",
+    "hex": "#C71585",
+    "rgb": {
+      "r": 199,
+      "g": 21,
+      "b": 133
+    },
+    "hsl": {
+      "h": 322,
+      "s": 81,
+      "l": 43
+    },
+    "oklch": "oklch(0.553 0.222 349.7)",
+    "luminance": 0.1437,
+    "family": "Pink"
+  },
+  {
+    "slug": "misty-rose",
+    "cssName": "mistyrose",
+    "name": "Misty Rose",
+    "hex": "#FFE4E1",
+    "rgb": {
+      "r": 255,
+      "g": 228,
+      "b": 225
+    },
+    "hsl": {
+      "h": 6,
+      "s": 100,
+      "l": 94
+    },
+    "oklch": "oklch(0.940 0.030 25.3)",
+    "luminance": 0.8218,
+    "family": "Pink"
+  },
+  {
+    "slug": "lavender-blush",
+    "cssName": "lavenderblush",
+    "name": "Lavender Blush",
+    "hex": "#FFF0F5",
+    "rgb": {
+      "r": 255,
+      "g": 240,
+      "b": 245
+    },
+    "hsl": {
+      "h": 340,
+      "s": 100,
+      "l": 97
+    },
+    "oklch": "oklch(0.968 0.017 355.1)",
+    "luminance": 0.9017,
+    "family": "Pink"
+  },
+  {
+    "slug": "red",
+    "cssName": "red",
+    "name": "Red",
+    "hex": "#FF0000",
+    "rgb": {
+      "r": 255,
+      "g": 0,
+      "b": 0
+    },
+    "hsl": {
+      "h": 0,
+      "s": 100,
+      "l": 50
+    },
+    "oklch": "oklch(0.628 0.258 29.2)",
+    "luminance": 0.2126,
+    "family": "Red"
+  },
+  {
+    "slug": "crimson",
+    "cssName": "crimson",
+    "name": "Crimson",
+    "hex": "#DC143C",
+    "rgb": {
+      "r": 220,
+      "g": 20,
+      "b": 60
+    },
+    "hsl": {
+      "h": 348,
+      "s": 83,
+      "l": 47
+    },
+    "oklch": "oklch(0.571 0.222 20.1)",
+    "luminance": 0.1604,
+    "family": "Red"
+  },
+  {
+    "slug": "firebrick",
+    "cssName": "firebrick",
+    "name": "Firebrick",
+    "hex": "#B22222",
+    "rgb": {
+      "r": 178,
+      "g": 34,
+      "b": 34
+    },
+    "hsl": {
+      "h": 0,
+      "s": 68,
+      "l": 42
+    },
+    "oklch": "oklch(0.497 0.180 26.8)",
+    "luminance": 0.1072,
+    "family": "Red"
+  },
+  {
+    "slug": "dark-red",
+    "cssName": "darkred",
+    "name": "Dark Red",
+    "hex": "#8B0000",
+    "rgb": {
+      "r": 139,
+      "g": 0,
+      "b": 0
+    },
+    "hsl": {
+      "h": 0,
+      "s": 100,
+      "l": 27
+    },
+    "oklch": "oklch(0.400 0.164 29.2)",
+    "luminance": 0.0549,
+    "family": "Red"
+  },
+  {
+    "slug": "indian-red",
+    "cssName": "indianred",
+    "name": "Indian Red",
+    "hex": "#CD5C5C",
+    "rgb": {
+      "r": 205,
+      "g": 92,
+      "b": 92
+    },
+    "hsl": {
+      "h": 0,
+      "s": 53,
+      "l": 58
+    },
+    "oklch": "oklch(0.615 0.144 22.2)",
+    "luminance": 0.2141,
+    "family": "Red"
+  },
+  {
+    "slug": "salmon",
+    "cssName": "salmon",
+    "name": "Salmon",
+    "hex": "#FA8072",
+    "rgb": {
+      "r": 250,
+      "g": 128,
+      "b": 114
+    },
+    "hsl": {
+      "h": 6,
+      "s": 93,
+      "l": 71
+    },
+    "oklch": "oklch(0.735 0.152 28.1)",
+    "luminance": 0.3698,
+    "family": "Red"
+  },
+  {
+    "slug": "tomato",
+    "cssName": "tomato",
+    "name": "Tomato",
+    "hex": "#FF6347",
+    "rgb": {
+      "r": 255,
+      "g": 99,
+      "b": 71
+    },
+    "hsl": {
+      "h": 9,
+      "s": 100,
+      "l": 64
+    },
+    "oklch": "oklch(0.696 0.196 32.3)",
+    "luminance": 0.3064,
+    "family": "Red"
+  },
+  {
+    "slug": "coral",
+    "cssName": "coral",
+    "name": "Coral",
+    "hex": "#FF7F50",
+    "rgb": {
+      "r": 255,
+      "g": 127,
+      "b": 80
+    },
+    "hsl": {
+      "h": 16,
+      "s": 100,
+      "l": 66
+    },
+    "oklch": "oklch(0.735 0.168 40.2)",
+    "luminance": 0.3702,
+    "family": "Red"
+  },
+  {
+    "slug": "maroon",
+    "cssName": "maroon",
+    "name": "Maroon",
+    "hex": "#800000",
+    "rgb": {
+      "r": 128,
+      "g": 0,
+      "b": 0
+    },
+    "hsl": {
+      "h": 0,
+      "s": 100,
+      "l": 25
+    },
+    "oklch": "oklch(0.377 0.155 29.2)",
+    "luminance": 0.0459,
+    "family": "Red"
+  },
+  {
+    "slug": "blue",
+    "cssName": "blue",
+    "name": "Blue",
+    "hex": "#0000FF",
+    "rgb": {
+      "r": 0,
+      "g": 0,
+      "b": 255
+    },
+    "hsl": {
+      "h": 240,
+      "s": 100,
+      "l": 50
+    },
+    "oklch": "oklch(0.452 0.313 264.1)",
+    "luminance": 0.0722,
+    "family": "Blue"
+  },
+  {
+    "slug": "navy",
+    "cssName": "navy",
+    "name": "Navy",
+    "hex": "#000080",
+    "rgb": {
+      "r": 0,
+      "g": 0,
+      "b": 128
+    },
+    "hsl": {
+      "h": 240,
+      "s": 100,
+      "l": 25
+    },
+    "oklch": "oklch(0.271 0.188 264.1)",
+    "luminance": 0.0156,
+    "family": "Blue"
+  },
+  {
+    "slug": "midnight-blue",
+    "cssName": "midnightblue",
+    "name": "Midnight Blue",
+    "hex": "#191970",
+    "rgb": {
+      "r": 25,
+      "g": 25,
+      "b": 112
+    },
+    "hsl": {
+      "h": 240,
+      "s": 64,
+      "l": 27
+    },
+    "oklch": "oklch(0.288 0.144 272.8)",
+    "luminance": 0.0207,
+    "family": "Blue"
+  },
+  {
+    "slug": "royal-blue",
+    "cssName": "royalblue",
+    "name": "Royal Blue",
+    "hex": "#4169E1",
+    "rgb": {
+      "r": 65,
+      "g": 105,
+      "b": 225
+    },
+    "hsl": {
+      "h": 225,
+      "s": 73,
+      "l": 57
+    },
+    "oklch": "oklch(0.560 0.188 266.4)",
+    "luminance": 0.1666,
+    "family": "Blue"
+  },
+  {
+    "slug": "steel-blue",
+    "cssName": "steelblue",
+    "name": "Steel Blue",
+    "hex": "#4682B4",
+    "rgb": {
+      "r": 70,
+      "g": 130,
+      "b": 180
+    },
+    "hsl": {
+      "h": 207,
+      "s": 44,
+      "l": 49
+    },
+    "oklch": "oklch(0.588 0.099 245.7)",
+    "luminance": 0.2056,
+    "family": "Blue"
+  },
+  {
+    "slug": "sky-blue",
+    "cssName": "skyblue",
+    "name": "Sky Blue",
+    "hex": "#87CEEB",
+    "rgb": {
+      "r": 135,
+      "g": 206,
+      "b": 235
+    },
+    "hsl": {
+      "h": 197,
+      "s": 71,
+      "l": 73
+    },
+    "oklch": "oklch(0.815 0.082 225.8)",
+    "luminance": 0.5529,
+    "family": "Blue"
+  },
+  {
+    "slug": "light-blue",
+    "cssName": "lightblue",
+    "name": "Light Blue",
+    "hex": "#ADD8E6",
+    "rgb": {
+      "r": 173,
+      "g": 216,
+      "b": 230
+    },
+    "hsl": {
+      "h": 195,
+      "s": 53,
+      "l": 79
+    },
+    "oklch": "oklch(0.856 0.049 219.7)",
+    "luminance": 0.6371,
+    "family": "Blue"
+  },
+  {
+    "slug": "powder-blue",
+    "cssName": "powderblue",
+    "name": "Powder Blue",
+    "hex": "#B0E0E6",
+    "rgb": {
+      "r": 176,
+      "g": 224,
+      "b": 230
+    },
+    "hsl": {
+      "h": 187,
+      "s": 52,
+      "l": 80
+    },
+    "oklch": "oklch(0.875 0.050 205.7)",
+    "luminance": 0.6825,
+    "family": "Blue"
+  },
+  {
+    "slug": "green",
+    "cssName": "green",
+    "name": "Green",
+    "hex": "#008000",
+    "rgb": {
+      "r": 0,
+      "g": 128,
+      "b": 0
+    },
+    "hsl": {
+      "h": 120,
+      "s": 100,
+      "l": 25
+    },
+    "oklch": "oklch(0.520 0.177 142.5)",
+    "luminance": 0.1544,
+    "family": "Green"
+  },
+  {
+    "slug": "lime",
+    "cssName": "lime",
+    "name": "Lime",
+    "hex": "#00FF00",
+    "rgb": {
+      "r": 0,
+      "g": 255,
+      "b": 0
+    },
+    "hsl": {
+      "h": 120,
+      "s": 100,
+      "l": 50
+    },
+    "oklch": "oklch(0.866 0.295 142.5)",
+    "luminance": 0.7152,
+    "family": "Green"
+  },
+  {
+    "slug": "dark-green",
+    "cssName": "darkgreen",
+    "name": "Dark Green",
+    "hex": "#006400",
+    "rgb": {
+      "r": 0,
+      "g": 100,
+      "b": 0
+    },
+    "hsl": {
+      "h": 120,
+      "s": 100,
+      "l": 20
+    },
+    "oklch": "oklch(0.436 0.148 142.5)",
+    "luminance": 0.0911,
+    "family": "Green"
+  },
+  {
+    "slug": "sea-green",
+    "cssName": "seagreen",
+    "name": "Sea Green",
+    "hex": "#2E8B57",
+    "rgb": {
+      "r": 46,
+      "g": 139,
+      "b": 87
+    },
+    "hsl": {
+      "h": 146,
+      "s": 50,
+      "l": 36
+    },
+    "oklch": "oklch(0.569 0.119 154.9)",
+    "luminance": 0.1973,
+    "family": "Green"
+  },
+  {
+    "slug": "medium-sea-green",
+    "cssName": "mediumseagreen",
+    "name": "Medium Sea Green",
+    "hex": "#3CB371",
+    "rgb": {
+      "r": 60,
+      "g": 179,
+      "b": 113
+    },
+    "hsl": {
+      "h": 147,
+      "s": 50,
+      "l": 47
+    },
+    "oklch": "oklch(0.684 0.144 155.0)",
+    "luminance": 0.3439,
+    "family": "Green"
+  },
+  {
+    "slug": "light-green",
+    "cssName": "lightgreen",
+    "name": "Light Green",
+    "hex": "#90EE90",
+    "rgb": {
+      "r": 144,
+      "g": 238,
+      "b": 144
+    },
+    "hsl": {
+      "h": 120,
+      "s": 73,
+      "l": 75
+    },
+    "oklch": "oklch(0.868 0.156 144.1)",
+    "luminance": 0.6909,
+    "family": "Green"
+  },
+  {
+    "slug": "dark-sea-green",
+    "cssName": "darkseagreen",
+    "name": "Dark Sea Green",
+    "hex": "#8FBC8F",
+    "rgb": {
+      "r": 143,
+      "g": 188,
+      "b": 143
+    },
+    "hsl": {
+      "h": 120,
+      "s": 25,
+      "l": 65
+    },
+    "oklch": "oklch(0.751 0.080 144.7)",
+    "luminance": 0.4379,
+    "family": "Green"
+  },
+  {
+    "slug": "spring-green",
+    "cssName": "springgreen",
+    "name": "Spring Green",
+    "hex": "#00FF7F",
+    "rgb": {
+      "r": 0,
+      "g": 255,
+      "b": 127
+    },
+    "hsl": {
+      "h": 150,
+      "s": 100,
+      "l": 50
+    },
+    "oklch": "oklch(0.875 0.235 151.0)",
+    "luminance": 0.7305,
+    "family": "Green"
+  },
+  {
+    "slug": "teal",
+    "cssName": "teal",
+    "name": "Teal",
+    "hex": "#008080",
+    "rgb": {
+      "r": 0,
+      "g": 128,
+      "b": 128
+    },
+    "hsl": {
+      "h": 180,
+      "s": 100,
+      "l": 25
+    },
+    "oklch": "oklch(0.543 0.093 194.8)",
+    "luminance": 0.17,
+    "family": "Green"
+  },
+  {
+    "slug": "purple",
+    "cssName": "purple",
+    "name": "Purple",
+    "hex": "#800080",
+    "rgb": {
+      "r": 128,
+      "g": 0,
+      "b": 128
+    },
+    "hsl": {
+      "h": 300,
+      "s": 100,
+      "l": 25
+    },
+    "oklch": "oklch(0.421 0.193 328.4)",
+    "luminance": 0.0615,
+    "family": "Purple"
+  },
+  {
+    "slug": "indigo",
+    "cssName": "indigo",
+    "name": "Indigo",
+    "hex": "#4B0082",
+    "rgb": {
+      "r": 75,
+      "g": 0,
+      "b": 130
+    },
+    "hsl": {
+      "h": 275,
+      "s": 100,
+      "l": 25
+    },
+    "oklch": "oklch(0.339 0.179 301.7)",
+    "luminance": 0.0311,
+    "family": "Purple"
+  },
+  {
+    "slug": "rebecca-purple",
+    "cssName": "rebeccapurple",
+    "name": "Rebecca Purple",
+    "hex": "#663399",
+    "rgb": {
+      "r": 102,
+      "g": 51,
+      "b": 153
+    },
+    "hsl": {
+      "h": 270,
+      "s": 50,
+      "l": 40
+    },
+    "oklch": "oklch(0.440 0.160 303.4)",
+    "luminance": 0.0749,
+    "family": "Purple"
+  },
+  {
+    "slug": "medium-purple",
+    "cssName": "mediumpurple",
+    "name": "Medium Purple",
+    "hex": "#9370DB",
+    "rgb": {
+      "r": 147,
+      "g": 112,
+      "b": 219
+    },
+    "hsl": {
+      "h": 260,
+      "s": 60,
+      "l": 65
+    },
+    "oklch": "oklch(0.627 0.158 296.7)",
+    "luminance": 0.2291,
+    "family": "Purple"
+  },
+  {
+    "slug": "violet",
+    "cssName": "violet",
+    "name": "Violet",
+    "hex": "#EE82EE",
+    "rgb": {
+      "r": 238,
+      "g": 130,
+      "b": 238
+    },
+    "hsl": {
+      "h": 300,
+      "s": 76,
+      "l": 72
+    },
+    "oklch": "oklch(0.762 0.186 327.2)",
+    "luminance": 0.4032,
+    "family": "Purple"
+  },
+  {
+    "slug": "orchid",
+    "cssName": "orchid",
+    "name": "Orchid",
+    "hex": "#DA70D6",
+    "rgb": {
+      "r": 218,
+      "g": 112,
+      "b": 214
+    },
+    "hsl": {
+      "h": 302,
+      "s": 59,
+      "l": 65
+    },
+    "oklch": "oklch(0.702 0.181 328.7)",
+    "luminance": 0.3135,
+    "family": "Purple"
+  },
+  {
+    "slug": "plum",
+    "cssName": "plum",
+    "name": "Plum",
+    "hex": "#DDA0DD",
+    "rgb": {
+      "r": 221,
+      "g": 160,
+      "b": 221
+    },
+    "hsl": {
+      "h": 300,
+      "s": 47,
+      "l": 75
+    },
+    "oklch": "oklch(0.783 0.108 326.5)",
+    "luminance": 0.4573,
+    "family": "Purple"
+  },
+  {
+    "slug": "lavender",
+    "cssName": "lavender",
+    "name": "Lavender",
+    "hex": "#E6E6FA",
+    "rgb": {
+      "r": 230,
+      "g": 230,
+      "b": 250
+    },
+    "hsl": {
+      "h": 240,
+      "s": 67,
+      "l": 94
+    },
+    "oklch": "oklch(0.931 0.027 285.9)",
+    "luminance": 0.8032,
+    "family": "Purple"
+  },
+  {
+    "slug": "orange",
+    "cssName": "orange",
+    "name": "Orange",
+    "hex": "#FFA500",
+    "rgb": {
+      "r": 255,
+      "g": 165,
+      "b": 0
+    },
+    "hsl": {
+      "h": 39,
+      "s": 100,
+      "l": 50
+    },
+    "oklch": "oklch(0.793 0.171 70.7)",
+    "luminance": 0.4817,
+    "family": "Orange"
+  },
+  {
+    "slug": "dark-orange",
+    "cssName": "darkorange",
+    "name": "Dark Orange",
+    "hex": "#FF8C00",
+    "rgb": {
+      "r": 255,
+      "g": 140,
+      "b": 0
+    },
+    "hsl": {
+      "h": 33,
+      "s": 100,
+      "l": 50
+    },
+    "oklch": "oklch(0.751 0.179 58.3)",
+    "luminance": 0.4002,
+    "family": "Orange"
+  },
+  {
+    "slug": "orange-red",
+    "cssName": "orangered",
+    "name": "Orange Red",
+    "hex": "#FF4500",
+    "rgb": {
+      "r": 255,
+      "g": 69,
+      "b": 0
+    },
+    "hsl": {
+      "h": 16,
+      "s": 100,
+      "l": 50
+    },
+    "oklch": "oklch(0.660 0.229 35.4)",
+    "luminance": 0.2552,
+    "family": "Orange"
+  },
+  {
+    "slug": "light-salmon",
+    "cssName": "lightsalmon",
+    "name": "Light Salmon",
+    "hex": "#FFA07A",
+    "rgb": {
+      "r": 255,
+      "g": 160,
+      "b": 122
+    },
+    "hsl": {
+      "h": 17,
+      "s": 100,
+      "l": 74
+    },
+    "oklch": "oklch(0.794 0.125 42.4)",
+    "luminance": 0.4781,
+    "family": "Orange"
+  },
+  {
+    "slug": "peach-puff",
+    "cssName": "peachpuff",
+    "name": "Peach Puff",
+    "hex": "#FFDAB9",
+    "rgb": {
+      "r": 255,
+      "g": 218,
+      "b": 185
+    },
+    "hsl": {
+      "h": 28,
+      "s": 100,
+      "l": 86
+    },
+    "oklch": "oklch(0.911 0.060 63.7)",
+    "luminance": 0.7491,
+    "family": "Orange"
+  },
+  {
+    "slug": "papaya-whip",
+    "cssName": "papayawhip",
+    "name": "Papaya Whip",
+    "hex": "#FFEFD5",
+    "rgb": {
+      "r": 255,
+      "g": 239,
+      "b": 213
+    },
+    "hsl": {
+      "h": 37,
+      "s": 100,
+      "l": 92
+    },
+    "oklch": "oklch(0.958 0.038 80.0)",
+    "luminance": 0.878,
+    "family": "Orange"
+  },
+  {
+    "slug": "dark-salmon",
+    "cssName": "darksalmon",
+    "name": "Dark Salmon",
+    "hex": "#E9967A",
+    "rgb": {
+      "r": 233,
+      "g": 150,
+      "b": 122
+    },
+    "hsl": {
+      "h": 15,
+      "s": 72,
+      "l": 70
+    },
+    "oklch": "oklch(0.751 0.108 39.4)",
+    "luminance": 0.4054,
+    "family": "Orange"
+  },
+  {
+    "slug": "yellow",
+    "cssName": "yellow",
+    "name": "Yellow",
+    "hex": "#FFFF00",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 0
+    },
+    "hsl": {
+      "h": 60,
+      "s": 100,
+      "l": 50
+    },
+    "oklch": "oklch(0.968 0.211 109.8)",
+    "luminance": 0.9278,
+    "family": "Yellow"
+  },
+  {
+    "slug": "gold",
+    "cssName": "gold",
+    "name": "Gold",
+    "hex": "#FFD700",
+    "rgb": {
+      "r": 255,
+      "g": 215,
+      "b": 0
+    },
+    "hsl": {
+      "h": 51,
+      "s": 100,
+      "l": 50
+    },
+    "oklch": "oklch(0.887 0.182 95.3)",
+    "luminance": 0.6986,
+    "family": "Yellow"
+  },
+  {
+    "slug": "light-yellow",
+    "cssName": "lightyellow",
+    "name": "Light Yellow",
+    "hex": "#FFFFE0",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 224
+    },
+    "hsl": {
+      "h": 60,
+      "s": 100,
+      "l": 94
+    },
+    "oklch": "oklch(0.992 0.040 107.1)",
+    "luminance": 0.9816,
+    "family": "Yellow"
+  },
+  {
+    "slug": "lemon-chiffon",
+    "cssName": "lemonchiffon",
+    "name": "Lemon Chiffon",
+    "hex": "#FFFACD",
+    "rgb": {
+      "r": 255,
+      "g": 250,
+      "b": 205
+    },
+    "hsl": {
+      "h": 54,
+      "s": 100,
+      "l": 90
+    },
+    "oklch": "oklch(0.978 0.058 102.2)",
+    "luminance": 0.9404,
+    "family": "Yellow"
+  },
+  {
+    "slug": "khaki",
+    "cssName": "khaki",
+    "name": "Khaki",
+    "hex": "#F0E68C",
+    "rgb": {
+      "r": 240,
+      "g": 230,
+      "b": 140
+    },
+    "hsl": {
+      "h": 54,
+      "s": 77,
+      "l": 75
+    },
+    "oklch": "oklch(0.913 0.112 102.8)",
+    "luminance": 0.7701,
+    "family": "Yellow"
+  },
+  {
+    "slug": "dark-khaki",
+    "cssName": "darkkhaki",
+    "name": "Dark Khaki",
+    "hex": "#BDB76B",
+    "rgb": {
+      "r": 189,
+      "g": 183,
+      "b": 107
+    },
+    "hsl": {
+      "h": 56,
+      "s": 38,
+      "l": 58
+    },
+    "oklch": "oklch(0.767 0.098 104.5)",
+    "luminance": 0.4575,
+    "family": "Yellow"
+  },
+  {
+    "slug": "pale-goldenrod",
+    "cssName": "palegoldenrod",
+    "name": "Pale Goldenrod",
+    "hex": "#EEE8AA",
+    "rgb": {
+      "r": 238,
+      "g": 232,
+      "b": 170
+    },
+    "hsl": {
+      "h": 55,
+      "s": 67,
+      "l": 80
+    },
+    "oklch": "oklch(0.921 0.080 103.2)",
+    "luminance": 0.7879,
+    "family": "Yellow"
+  },
+  {
+    "slug": "goldenrod",
+    "cssName": "goldenrod",
+    "name": "Goldenrod",
+    "hex": "#DAA520",
+    "rgb": {
+      "r": 218,
+      "g": 165,
+      "b": 32
+    },
+    "hsl": {
+      "h": 43,
+      "s": 74,
+      "l": 49
+    },
+    "oklch": "oklch(0.752 0.147 84.0)",
+    "luminance": 0.4192,
+    "family": "Yellow"
+  },
+  {
+    "slug": "brown",
+    "cssName": "brown",
+    "name": "Brown",
+    "hex": "#A52A2A",
+    "rgb": {
+      "r": 165,
+      "g": 42,
+      "b": 42
+    },
+    "hsl": {
+      "h": 0,
+      "s": 59,
+      "l": 41
+    },
+    "oklch": "oklch(0.481 0.160 25.6)",
+    "luminance": 0.0982,
+    "family": "Brown"
+  },
+  {
+    "slug": "saddle-brown",
+    "cssName": "saddlebrown",
+    "name": "Saddle Brown",
+    "hex": "#8B4513",
+    "rgb": {
+      "r": 139,
+      "g": 69,
+      "b": 19
+    },
+    "hsl": {
+      "h": 25,
+      "s": 76,
+      "l": 31
+    },
+    "oklch": "oklch(0.471 0.112 50.8)",
+    "luminance": 0.0979,
+    "family": "Brown"
+  },
+  {
+    "slug": "sienna",
+    "cssName": "sienna",
+    "name": "Sienna",
+    "hex": "#A0522D",
+    "rgb": {
+      "r": 160,
+      "g": 82,
+      "b": 45
+    },
+    "hsl": {
+      "h": 19,
+      "s": 56,
+      "l": 40
+    },
+    "oklch": "oklch(0.526 0.115 44.6)",
+    "luminance": 0.137,
+    "family": "Brown"
+  },
+  {
+    "slug": "chocolate",
+    "cssName": "chocolate",
+    "name": "Chocolate",
+    "hex": "#D2691E",
+    "rgb": {
+      "r": 210,
+      "g": 105,
+      "b": 30
+    },
+    "hsl": {
+      "h": 25,
+      "s": 75,
+      "l": 47
+    },
+    "oklch": "oklch(0.634 0.155 50.3)",
+    "luminance": 0.239,
+    "family": "Brown"
+  },
+  {
+    "slug": "peru",
+    "cssName": "peru",
+    "name": "Peru",
+    "hex": "#CD853F",
+    "rgb": {
+      "r": 205,
+      "g": 133,
+      "b": 63
+    },
+    "hsl": {
+      "h": 30,
+      "s": 59,
+      "l": 53
+    },
+    "oklch": "oklch(0.678 0.123 62.2)",
+    "luminance": 0.3011,
+    "family": "Brown"
+  },
+  {
+    "slug": "sandy-brown",
+    "cssName": "sandybrown",
+    "name": "Sandy Brown",
+    "hex": "#F4A460",
+    "rgb": {
+      "r": 244,
+      "g": 164,
+      "b": 96
+    },
+    "hsl": {
+      "h": 28,
+      "s": 87,
+      "l": 67
+    },
+    "oklch": "oklch(0.784 0.127 59.7)",
+    "luminance": 0.4663,
+    "family": "Brown"
+  },
+  {
+    "slug": "tan",
+    "cssName": "tan",
+    "name": "Tan",
+    "hex": "#D2B48C",
+    "rgb": {
+      "r": 210,
+      "g": 180,
+      "b": 140
+    },
+    "hsl": {
+      "h": 34,
+      "s": 44,
+      "l": 69
+    },
+    "oklch": "oklch(0.786 0.064 74.6)",
+    "luminance": 0.4824,
+    "family": "Brown"
+  },
+  {
+    "slug": "burlywood",
+    "cssName": "burlywood",
+    "name": "Burlywood",
+    "hex": "#DEB887",
+    "rgb": {
+      "r": 222,
+      "g": 184,
+      "b": 135
+    },
+    "hsl": {
+      "h": 34,
+      "s": 57,
+      "l": 70
+    },
+    "oklch": "oklch(0.805 0.078 73.4)",
+    "luminance": 0.5156,
+    "family": "Brown"
+  },
+  {
+    "slug": "wheat",
+    "cssName": "wheat",
+    "name": "Wheat",
+    "hex": "#F5DEB3",
+    "rgb": {
+      "r": 245,
+      "g": 222,
+      "b": 179
+    },
+    "hsl": {
+      "h": 39,
+      "s": 77,
+      "l": 83
+    },
+    "oklch": "oklch(0.909 0.061 83.0)",
+    "luminance": 0.7491,
+    "family": "Brown"
+  },
+  {
+    "slug": "dim-gray",
+    "cssName": "dimgray",
+    "name": "Dim Gray",
+    "hex": "#696969",
+    "rgb": {
+      "r": 105,
+      "g": 105,
+      "b": 105
+    },
+    "hsl": {
+      "h": 0,
+      "s": 0,
+      "l": 41
+    },
+    "oklch": "oklch(0.521 0.000 0.0)",
+    "luminance": 0.1413,
+    "family": "Gray"
+  },
+  {
+    "slug": "gray",
+    "cssName": "gray",
+    "name": "Gray",
+    "hex": "#808080",
+    "rgb": {
+      "r": 128,
+      "g": 128,
+      "b": 128
+    },
+    "hsl": {
+      "h": 0,
+      "s": 0,
+      "l": 50
+    },
+    "oklch": "oklch(0.600 0.000 0.0)",
+    "luminance": 0.2159,
+    "family": "Gray"
+  },
+  {
+    "slug": "dark-gray",
+    "cssName": "darkgray",
+    "name": "Dark Gray",
+    "hex": "#A9A9A9",
+    "rgb": {
+      "r": 169,
+      "g": 169,
+      "b": 169
+    },
+    "hsl": {
+      "h": 0,
+      "s": 0,
+      "l": 66
+    },
+    "oklch": "oklch(0.735 0.000 0.0)",
+    "luminance": 0.3968,
+    "family": "Gray"
+  },
+  {
+    "slug": "silver",
+    "cssName": "silver",
+    "name": "Silver",
+    "hex": "#C0C0C0",
+    "rgb": {
+      "r": 192,
+      "g": 192,
+      "b": 192
+    },
+    "hsl": {
+      "h": 0,
+      "s": 0,
+      "l": 75
+    },
+    "oklch": "oklch(0.808 0.000 0.0)",
+    "luminance": 0.5271,
+    "family": "Gray"
+  },
+  {
+    "slug": "light-gray",
+    "cssName": "lightgray",
+    "name": "Light Gray",
+    "hex": "#D3D3D3",
+    "rgb": {
+      "r": 211,
+      "g": 211,
+      "b": 211
+    },
+    "hsl": {
+      "h": 0,
+      "s": 0,
+      "l": 83
+    },
+    "oklch": "oklch(0.867 0.000 0.0)",
+    "luminance": 0.6514,
+    "family": "Gray"
+  },
+  {
+    "slug": "gainsboro",
+    "cssName": "gainsboro",
+    "name": "Gainsboro",
+    "hex": "#DCDCDC",
+    "rgb": {
+      "r": 220,
+      "g": 220,
+      "b": 220
+    },
+    "hsl": {
+      "h": 0,
+      "s": 0,
+      "l": 86
+    },
+    "oklch": "oklch(0.894 0.000 0.0)",
+    "luminance": 0.7157,
+    "family": "Gray"
+  },
+  {
+    "slug": "slate-gray",
+    "cssName": "slategray",
+    "name": "Slate Gray",
+    "hex": "#708090",
+    "rgb": {
+      "r": 112,
+      "g": 128,
+      "b": 144
+    },
+    "hsl": {
+      "h": 210,
+      "s": 13,
+      "l": 50
+    },
+    "oklch": "oklch(0.593 0.031 248.3)",
+    "luminance": 0.209,
+    "family": "Gray"
+  },
+  {
+    "slug": "dark-slate-gray",
+    "cssName": "darkslategray",
+    "name": "Dark Slate Gray",
+    "hex": "#2F4F4F",
+    "rgb": {
+      "r": 47,
+      "g": 79,
+      "b": 79
+    },
+    "hsl": {
+      "h": 180,
+      "s": 25,
+      "l": 25
+    },
+    "oklch": "oklch(0.403 0.038 195.8)",
+    "luminance": 0.0676,
+    "family": "Gray"
+  },
+  {
+    "slug": "black",
+    "cssName": "black",
+    "name": "Black",
+    "hex": "#000000",
+    "rgb": {
+      "r": 0,
+      "g": 0,
+      "b": 0
+    },
+    "hsl": {
+      "h": 0,
+      "s": 0,
+      "l": 0
+    },
+    "oklch": "oklch(0.000 0.000 0.0)",
+    "luminance": 0,
+    "family": "Gray"
+  },
+  {
+    "slug": "white",
+    "cssName": "white",
+    "name": "White",
+    "hex": "#FFFFFF",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 255
+    },
+    "hsl": {
+      "h": 0,
+      "s": 0,
+      "l": 100
+    },
+    "oklch": "oklch(1.000 0.000 0.0)",
+    "luminance": 1,
+    "family": "White"
+  },
+  {
+    "slug": "ivory",
+    "cssName": "ivory",
+    "name": "Ivory",
+    "hex": "#FFFFF0",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 240
+    },
+    "hsl": {
+      "h": 60,
+      "s": 100,
+      "l": 97
+    },
+    "oklch": "oklch(0.996 0.020 106.8)",
+    "luminance": 0.9907,
+    "family": "White"
+  },
+  {
+    "slug": "white-smoke",
+    "cssName": "whitesmoke",
+    "name": "White Smoke",
+    "hex": "#F5F5F5",
+    "rgb": {
+      "r": 245,
+      "g": 245,
+      "b": 245
+    },
+    "hsl": {
+      "h": 0,
+      "s": 0,
+      "l": 96
+    },
+    "oklch": "oklch(0.970 0.000 0.0)",
+    "luminance": 0.9131,
+    "family": "White"
+  },
+  {
+    "slug": "linen",
+    "cssName": "linen",
+    "name": "Linen",
+    "hex": "#FAF0E6",
+    "rgb": {
+      "r": 250,
+      "g": 240,
+      "b": 230
+    },
+    "hsl": {
+      "h": 30,
+      "s": 67,
+      "l": 94
+    },
+    "oklch": "oklch(0.960 0.017 67.6)",
+    "luminance": 0.8836,
+    "family": "White"
+  },
+  {
+    "slug": "cornsilk",
+    "cssName": "cornsilk",
+    "name": "Cornsilk",
+    "hex": "#FFF8DC",
+    "rgb": {
+      "r": 255,
+      "g": 248,
+      "b": 220
+    },
+    "hsl": {
+      "h": 48,
+      "s": 100,
+      "l": 93
+    },
+    "oklch": "oklch(0.977 0.037 95.4)",
+    "luminance": 0.9356,
+    "family": "White"
+  }
+]
